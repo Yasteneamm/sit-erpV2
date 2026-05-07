@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Rename-Item *)",
+      "PowerShell(cmd /c \"cd C:\\\\xampp\\\\htdocs && ren sit-crm sit-erp\")",
+      "PowerShell(Start-Process -FilePath \"cmd.exe\" -ArgumentList '/c', 'ren', 'C:\\\\xampp\\\\htdocs\\\\sit-crm', 'sit-erp' -WindowStyle Hidden -Wait)"
+    ]
+  }
+}
